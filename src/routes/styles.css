@@ -1,0 +1,19 @@
+:root {
+	--color-primary: hsl(0, 66%, 69%);
+	--color-secondary: hsl(0, 12%, 69%);
+	--color-background: hsl(0, 0%, 94%);
+	--color-text: hsl(0, 0%, 20%);
+}
+
+html {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background-color: var(--color-background);
+	color: var(--color-text);
+	overflow: hidden;
+	margin: 0;
+}
